@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MyApp008bDataStore</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_settings">Nastavení</string>
+    <string name="dashboard_title">Dashboard (Přehled)</string>
+    <string name="settings_title">Nastavení</string>
+    <string name="player_name_hint">Hráč 1</string>
+    <string name="switch_status_label">Přepínač stavu</string>
+    <string name="spinning_progressbar_label">Trvale točící se ProgressBar</string>
+    <string name="btn_save">Uložit</string>
+    <string name="interactive_title">Interaktivní prvek:</string>
+    <string name="btn_interactive_default">Klikací tlačítko (Počet: 0)</string>
+    <string name="btn_interactive_format">Klikací tlačítko (Počet: %d)</string>
+    <string name="tv_player_name_default">Jméno: Hráč 1</string>
+    <string name="tv_player_name_format">Jméno: %s</string>
+    <string name="tv_vip_status_default">Přepínač: Vypnuto</string>
+    <string name="tv_vip_status_format">Přepínač: %s</string>
+    <string name="status_on">Zapnuto</string>
+    <string name="status_off">Vypnuto</string>
+    <string name="btn_refresh">Obnovit výpis</string>
+    <string name="save_success">Data byla úspěšně uložena!</string>
+    <string name="btn_undo">Zpět</string>
+    <string name="save_undone">Uložení bylo vráceno zpět</string>
+</resources>
